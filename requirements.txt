@@ -4,4 +4,5 @@ scikit-image>=0.21.0
 streamlit>=1.28.0
 plotly>=5.15.0
 pytest>=7.4.0
-# Note for Pod 1 (Windows + Zemax OpticStudio only): install separately via `pip install zospy`
+zospy>=2.2.0
+# Run pip install -r requirements.txt in your virtual environment terminal to install all other dependencies.
